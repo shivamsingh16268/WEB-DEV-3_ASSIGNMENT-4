@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Lab 4: Secure Connect and Communication Platform
 
 **Course:** Web Dev III | **Unit:** Unit - 4 | **Marks:** 2.5
@@ -63,6 +62,3 @@ secure-connect-lab/
 
 ### 7. Server Connection & Socket.IO Real-Time Chat Console
 ![Server and Socket.IO Output](./secure-connect-lab/server_connected.jpg)
-=======
-# WEB-DEV-3-ASSIGNMENT-4
->>>>>>> c926fd8801b664d5b88bef7902627c6c65d84e9f
